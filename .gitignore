@@ -165,9 +165,6 @@ wandb/
 runs/
 
 # Data files
-*.csv
-*.json
-*.jsonl
 !dataset_info.json
 !*demo*.json
 !*demo*.jsonl
