@@ -1,4 +1,4 @@
-# AMLCLG-2024
+# ProdVision
 
 A machine learning solution for extracting entity values (weight, volume, dimensions, etc.) from product images using fine-tuned Qwen2-VL model for the Amazon ML Challenge 2024.
 
